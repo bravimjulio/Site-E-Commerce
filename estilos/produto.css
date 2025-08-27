@@ -1,0 +1,174 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.header-bg {
+  background: #000;
+}
+
+.header {
+  display: grid;
+  padding: 20px;
+  align-items: center;
+  grid-template-columns: 150px 1fr;
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  display: block;
+}
+
+ul {
+  list-style: none;
+}
+
+nav {
+  justify-self: center;
+  width: 800px;
+  margin-left: -150px;
+  align-self: self-end;
+}
+
+.logo {
+  border-radius: 50px;
+}
+
+.lista-header {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+
+  font-family: Inter;
+  font-weight: 400;
+  font-size: 24px;
+}
+
+.nav-input {
+  display: block;
+  padding: 10px;
+  color: #000;
+  border: none;
+  width: 100%;
+  border-radius: 25px;
+}
+
+.pesquisa {
+  display: flex;
+  background-color: #fff;
+  padding: 5px;
+  border-radius: 25px;
+  margin-bottom: 20px;
+}
+
+.pesquisa img {
+  max-width: 40px;
+  object-fit: cover;
+}
+
+.lista-header li a {
+  padding: 5px 10px;
+  background: rgba(217, 217, 217, 1);
+  border-radius: 25px;
+  color: #000;
+}
+
+main {
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 40px;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  justify-items: center;
+  gap: 50px;
+}
+
+.direita-title {
+  max-width: 25ch;
+  font-family: Inter;
+  font-weight: 400;
+  font-size: 48px;
+  margin-bottom: 20px;
+  max-width: 20ch;
+}
+
+.imagens-baixo {
+  display: flex;
+  justify-content: space-around;
+}
+
+.imagens-baixo img {
+  cursor: pointer;
+}
+
+.direita-text {
+  font-family: Inter;
+  font-weight: 400;
+  font-size: 20px;
+}
+
+.btn-compra {
+  font-family: Inter;
+  font-weight: 400;
+  font-size: 64px;
+  padding: 10px 20px;
+  background: rgba(217, 217, 217, 1);
+  text-align: center;
+  border-radius: 25px;
+  text-transform: uppercase;
+}
+
+.btn-baixo {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.curtir {
+  max-width: 60px;
+  padding: 10px;
+  background: rgba(217, 217, 217, 1);
+  border-radius: 25px;
+}
+
+.carrinho {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(217, 217, 217, 1);
+  border-radius: 25px;
+  padding: 10px;
+}
+
+.carrinho img {
+  max-width: 40px;
+}
+
+footer {
+  text-align: center;
+  font-family: Inter;
+  margin-top: 40px;
+}
+
+.text-footer {
+  font-size: 16px;
+}
+a {
+  transition: 0.3s;
+}
+
+a:hover {
+  scale: 1.1;
+}
